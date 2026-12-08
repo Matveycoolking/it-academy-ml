@@ -1,0 +1,37 @@
+[
+  {
+    "file": "notebooks/01-orders-eda.ipynb",
+    "source_colab": "https://colab.research.google.com/drive/1FIk8MOncN0cuBfwHEmD7fouCbuGFTRI_",
+    "source_sha256": "25ef66cb41b51413780f40b0289a0e6b58170f0cc85c0f53094be8ed7d638e59"
+  },
+  {
+    "file": "notebooks/02-logistic-regression.ipynb",
+    "source_colab": "https://colab.research.google.com/drive/1LGBZAZIgO3i1oI4PjgCb5Uxy3zuBFlXR",
+    "source_sha256": "353cfe6b103e44cf78edf1632caf7e1f496e377b77e97c155d346fd90f54da1b"
+  },
+  {
+    "file": "notebooks/04-store-clustering.ipynb",
+    "source_colab": "https://colab.research.google.com/drive/1O8t4_b455L4vcI1ddEkUBd-PTfI2VwpK",
+    "source_sha256": "07cddeee02ff78e714aee27bd4803a335e051e7a788966f08b6943714d708b4f"
+  },
+  {
+    "file": "notebooks/06-knn-baseline.ipynb",
+    "source_colab": "https://colab.research.google.com/drive/13lvaYv8Iz5QT51lWbFYq7WNEvJGlFWn8",
+    "source_sha256": "a95ec6853ff194d085955699c4b340c9d55c8dd91fe880db6a5b0a54f66edd84"
+  },
+  {
+    "file": "notebooks/07-random-forest.ipynb",
+    "source_colab": "https://colab.research.google.com/drive/1lVVYWWvqbfzjYFIFPldD8ozWCsCLwu_u",
+    "source_sha256": "cfacd6b058dbb3f440a8f6d449a66509cde8bbcc0a436e4b39f75859e006429c"
+  },
+  {
+    "file": "notebooks/08-dcgan-pytorch.ipynb",
+    "source_colab": "https://colab.research.google.com/drive/1pAqRCt-5PTojxCPkQOSpChnJL1fBHu3h",
+    "source_sha256": "84952cc2e4c802b216d1eed9439ad0b0ad6a7efcdee2a77c43abd02f56f897e5"
+  },
+  {
+    "file": "notebooks/09-llm-summarization.ipynb",
+    "source_colab": "https://colab.research.google.com/drive/1gT5RH5nsvZ1XWq7wnS7C12IteubhHYnV",
+    "source_sha256": "b4272e5b4a0b5b8d67904be7a2eae55f461de4df827ed27959b5a05fbda6108b"
+  }
+]

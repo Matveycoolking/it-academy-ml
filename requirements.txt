@@ -1,0 +1,16 @@
+# Unpinned dependency inventory; not a verified lockfile.
+jupyter
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+plotly
+umap-learn
+torch
+torchvision
+kagglehub
+requests
+beautifulsoup4
+openai
+# google.colab is supplied by the Colab runtime for lab 9.

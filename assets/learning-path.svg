@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="230" viewBox="0 0 1040 230" role="img" aria-labelledby="title desc">
+  <title id="title">IT Academy TUSUR — Python and Machine Learning</title>
+  <desc id="desc">262 hours, 7 notebooks: Data preparation, machine learning, neural networks and LLM.</desc>
+  <rect width="1040" height="230" rx="20" fill="#11283f"/>
+  <circle cx="988" cy="42" r="120" fill="#153d50"/>
+  <path d="M800 230L1040 0M875 230L1040 65" stroke="#207079" opacity=".55"/>
+  <g font-family="Arial, sans-serif">
+    <text x="38" y="42" font-size="13" letter-spacing="3" fill="#69d6cb">MATVEY ZAGIROV / LEARNING LAB</text>
+    <text x="38" y="83" font-size="31" font-weight="700" fill="#fff">Python · Machine Learning · LLM</text>
+    <text x="38" y="112" font-size="17" fill="#b7cbd7">IT Academy TUSUR / 2026 / 262 hours / 7 notebooks</text>
+    <g fill="#173f51" stroke="#347485">
+      <rect x="38" y="145" width="235" height="48" rx="8"/>
+      <rect x="307" y="145" width="235" height="48" rx="8"/>
+      <rect x="576" y="145" width="235" height="48" rx="8"/>
+    </g>
+    <g fill="#e6f5f6" font-size="16">
+      <text x="57" y="175">01 / DATA &amp; FEATURES</text>
+      <text x="326" y="175">02 / MODELS &amp; ERRORS</text>
+      <text x="595" y="175">03 / GAN &amp; LLM API</text>
+    </g>
+    <g fill="#69d6cb" font-size="24"><text x="280" y="176">→</text><text x="549" y="176">→</text></g>
+  </g>
+</svg>
